@@ -1,7 +1,7 @@
-FDA catalysts — next 180d (2026-12-09)
-  2026-12-12  VNDA PDUFA  (3d)
-  2026-12-27  PRAX PDUFA  (18d)
-  2027-01-29  PRAX PDUFA  (51d)
-  2027-02-28  PVLA PDUFA  (81d)
-  2027-02-28  VRTX PDUFA  (81d)
+FDA catalysts — next 180d (2026-12-10)
+  2026-12-12  VNDA PDUFA  (2d)
+  2026-12-27  PRAX PDUFA  (17d)
+  2027-01-29  PRAX PDUFA  (50d)
+  2027-02-28  PVLA PDUFA  (80d)
+  2027-02-28  VRTX PDUFA  (80d)
 Curated regulatory calendar · not investment advice · arkenlabs.eu
